@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Input Types</title>
+  </head>
+  <body>
+    <form action="/contact-me">
+      <!--Text-->
+      Text:<input
+        type="text"
+        placeholder="
+    enter text"
+      /><br />
+      <!--Password-->
+      Password:<input type="password" /><br />
+      <!--Date-->
+      Date:<input type="date" /><br />
+      <!--File-->
+      File:<input type="file" /><br />
+      <!--Color-->
+
+      Color: <input type="color" /><br />
+      <!--Range-->
+      Price Range: <input type="range" /><br />
+      <!--Button-->
+      Poke me : <input type="button" value="poked" /><br />
+      Submit: <input type="Submit" /><br>
+      <!--Radio-->
+      <label for="male">Male
+      <input type="radio" id="male" name="gender" value="male"></label>
+      </label><br>
+      <label for="female">Female 
+        <input type="radio" id="female" name="gender" value="female">
+      </label><br>
+      <label for="other">other
+        <input type="radio" id="other" name="gender" value="other">
+      </label><br>
+      <!--Checkbox-->
+       <label for="c">C</label>
+       <input type="checkbox" name="lang" id="c"><br>
+       <label for="java">Java</label>
+       <input type="checkbox" name="lang" id="c"><br>
+       <label for="python">Python</label>
+       <input type="checkbox" name="lang" id="c"><br>
+       <!--Select-->
+       <label for="country">Choose a Country</label>
+       <select name="country" id="country">
+        <option value="India">India</option>
+        <option value="UK">UK</option>
+        <option value="US">US</option>
+        <option value="other">Other</option>
+       </select><br>
+       <!--Text Area-->
+       <label for="text">FeedBack
+        <textarea name="feedback" id="feedback" rows="4" cols="8">please give a feedback</textarea>
+       </label>
+    </form>
+  </body>
+</html>
